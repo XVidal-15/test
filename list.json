@@ -1,0 +1,44 @@
+{
+  "name": "PS5 14.xx Custom Payloads",
+  "payloads": [
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng (14.xx)",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/latest/download/kstuff.elf",
+      "description": "Kernel stuff payload for 14.xx firmware releases.",
+      "version": "latest",
+      "last_update": "2026-12-26",
+      "category": "Kernel",
+      "checksum": "",
+      "author": "Fenix46",
+      "icon_key": "kernel"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader",
+      "filename": "autoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/autoloader.elf",
+      "description": "Autoloader payload distributed via eymenhuda releases.",
+      "version": "latest",
+      "last_update": "2026-12-26",
+      "category": "Loader",
+      "checksum": "",
+      "author": "eymenhuda",
+      "icon_key": "loader"
+    },
+    {
+      "id": "tequila",
+      "name": "Tequila",
+      "filename": "tequila.elf",
+      "url": "https://github.com/recompdev/tequila/releases/latest/download/tequila.elf",
+      "description": "Payload release from recompdev/tequila.",
+      "version": "latest",
+      "last_update": "2026-12-26",
+      "category": "Tools",
+      "checksum": "",
+      "author": "recompdev",
+      "icon_key": "tool"
+    }
+  ]
+}
