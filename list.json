@@ -28,11 +28,24 @@
       "icon_key": "loader"
     },
     {
-      "id": "tequila",
-      "name": "Tequila",
-      "filename": "tequila.elf",
-      "url": "https://github.com/recompdev/tequila/releases/latest/download/tequila.elf",
-      "description": "Payload release from recompdev/tequila.",
+      "id": "RDR2-PS5-PORT",
+      "name": "RDR2-PS5-PORT",
+      "filename": rdr2-ps5-port.elf",
+      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/latest/download/rdr2-ps5-port.elf",
+      "description": "Payload release from RDR2-PS5-PORT.",
+      "version": "latest",
+      "last_update": "2026-12-26",
+      "category": "Tools",
+      "checksum": "",
+      "author": "recompdev",
+      "icon_key": "tool"
+    },
+    {
+      "id": "Prism5",
+      "name": "Prism5",
+      "filename": "rism5-5783246.elf",
+      "url": "https://github.com/HSgod/Prism5/releases/latest/download/prism5-5783246.elf",
+      "description": "Swap upscalers (FSR 3.1.6 / PSSR / BYO FSR 4 / BYO LOSELESS 4.0 & DLSS K) and add 4K HDR x2/x3 FG on jailbroken PS5 [.elf]",
       "version": "latest",
       "last_update": "2026-12-26",
       "category": "Tools",
@@ -40,5 +53,6 @@
       "author": "recompdev",
       "icon_key": "tool"
     }
+  
   ]
 }
