@@ -30,7 +30,7 @@
     {
       "id": "RDR2-PS5-PORT",
       "name": "RDR2-PS5-PORT",
-      "filename": rdr2-ps5-port.elf",
+      "filename": "rdr2-ps5-port.elf",
       "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/latest/download/rdr2-ps5-port.elf",
       "description": "Payload release from RDR2-PS5-PORT.",
       "version": "latest",
