@@ -17,8 +17,8 @@
     {
       "id": "elnino-autoloader",
       "name": "ElNino Autoloader",
-      "filename": "autoloader.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/autoloader.elf",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/latest/download/eymenhuda-elninoautoloader.elf",
       "description": "Autoloader payload distributed via eymenhuda releases.",
       "version": "latest",
       "last_update": "2026-12-26",
