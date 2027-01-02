@@ -28,16 +28,16 @@
       "icon_key": "loader"
     },
     {
-      "id": "RDR2-PS5-PORT",
-      "name": "RDR2-PS5-PORT",
-      "filename": "rdr2-ps5-port.elf",
-      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/latest/download/rdr2-ps5-port.elf",
+      "id": "Leonida Enhanced Edition",
+      "name": "Leonida Enhanced Edition",
+      "filename": "leonida-ee.elf",
+      "url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/latest/download/leonida-ee.elf",
       "description": "Payload release from RDR2-PS5-PORT.",
       "version": "latest",
       "last_update": "2026-12-26",
       "category": "Tools",
       "checksum": "",
-      "author": "recompdev",
+      "author": "lowbit",
       "icon_key": "tool"
     },
     {
